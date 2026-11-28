@@ -1,0 +1,505 @@
+body {
+    background-color: #1D1330;
+}
+
+body * {
+    color: white;
+    font-family: Jost, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+nav > * {
+    margin: 0.5em 2.5em;
+}
+
+nav * {
+    font-family: Inter, sans-serif;
+    font-size: 100%;
+}
+
+nav a:first-of-type img {
+    height: 4em;
+}
+
+nav > :not(.no-underline):hover, nav details a:hover {
+    padding: 4px 0;
+    background-size: 100% 2px;
+    background-clip: padding-box;
+    background-repeat: no-repeat;
+    background-position: center bottom 0px;
+    background-image: linear-gradient(to right, #46B89E, #46B89E00);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ::marker {
+    content: none;
+}
+
+nav summary img {
+    margin-left: 0.5rem;
+    height: 0.5rem;
+}
+
+nav button {
+    border: 1.5px solid #3FE3F3;
+    border-radius: 0.75em / 0.5em;
+    padding: 0.5em 2.5em;
+    background: none;
+}
+
+nav details > ul {
+    position: absolute;
+    margin: 0.5em 0em;
+    padding-inline-start: 0;
+    border: 1px solid #6A81FB;
+    border-radius: 0.5em;
+    background-color: #121B36;
+}
+
+nav details li {
+    margin: 1em 2em;
+}
+
+main {
+    padding: 0 10%;
+}
+
+article:first-of-type {
+    margin-top: 4em;
+}
+
+
+article + article {
+    margin-top: 3em;
+}
+
+.intro {
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+@media screen and (width <= 500px) {
+    .intro {
+        flex-wrap: wrap;
+    }
+}
+
+
+h1, .intro button {
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.intro section {
+    display: inline-block;
+    vertical-align: top;
+}
+
+.intro aside {
+    display: inline-block;
+    width: 40%;
+    text-align: right;
+    padding-left: 10%;
+}
+
+.intro aside img {
+    width: 100%;
+}
+
+.intro button {
+    background: linear-gradient(187.72deg, #4649B8 -20.1%, rgba(96, 69, 173, 0) 165.12%);
+    border-radius: 0.5em;
+    border: none;
+    font-size: medium;
+    padding: 1em 2em;
+}
+
+.what-the-code {
+    text-align: center;
+}
+
+.what-the-code div {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 2em;
+    flex-wrap: wrap;
+}
+
+.list-element img {
+    height: 2lh;
+    margin-right: 0.5em;
+}
+
+.list-element {
+    display: flex;
+    align-items: center;
+}
+
+.subarticle {
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+.subarticle h2 {
+    color: #858585;
+    font-size: 1.5em;
+    margin: 0;
+}
+
+.subarticle h3 {
+    color: #3FE3F3;
+    font-size: 1em;
+    margin: 0.5em;
+}
+
+.application div, .product div {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.application section {
+    background-color: #1F263D;
+    padding: 1em;
+    margin: 1em;
+}
+
+.application section img {
+    height: 4em;
+    margin: 1em 0;
+}
+
+.application section p {
+    font-weight: 300;
+    line-height: 2;
+}
+
+.product section {
+    margin: 1em;
+    text-align: justify;
+}
+
+.product h2 {
+    text-transform: uppercase;
+    margin-top: 1em;
+    font-weight: 500;
+    font-size: x-large;
+}
+
+.product a {
+    text-decoration: none;
+    color: #3FE3F3;
+}
+
+.product img {
+    width: 100%;
+    height: 20em;
+    object-fit: cover;
+}
+
+.cases > div {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.cases section {
+    background: linear-gradient(80.48deg, #6551B1 9.46%, #1D2E6C 105.97%, #4A286A 105.97%);
+    text-align: justify;
+    padding: 2em 3em;
+    margin: 1em;
+}
+
+/* .cases .case1 {
+    position: relative;
+    left: -25%;
+    
+} */
+
+.cases > h1 { 
+    display: inline-block;
+    margin-right: auto;
+    font-size: larger;
+}
+
+.cases h2 {
+    color: white;
+    text-transform: uppercase;
+    font-weight: normal;
+}
+
+.cases div h1 {
+    text-align: left;
+}
+
+.cases span {
+    display: flex;
+    align-items: center;
+}
+
+.cases span div * {
+    margin: 0 1rem;
+    display: block;
+}
+
+.cases span a {
+    /* flex-grow: 1; */
+    margin-left: auto;
+    color: #F3F13F;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.cases section img {
+    width: 4em;
+    height: 4em;
+    border-radius: 100%;
+    object-fit: cover;
+}
+
+.cases > span > a {
+    display: inline-block;
+    margin-left: auto;
+    color: #3FE3F3;
+    text-decoration: none;
+}
+
+.cases > span > a > img {
+    height: 0.5em;
+}
+
+.cases > img {
+    margin-top: 2em;
+    height: 0.75em;
+}
+
+.technologies input[type=radio] {
+    display: none;
+}
+
+.technologies label {
+    font-size: larger;
+    margin: 1em 0;
+    min-width: 6em;
+    padding-bottom: 0.5em;
+    padding-left: 3em;
+    padding-right: 3em;
+    background-repeat: no-repeat;
+    background-size: 12em 4px;
+    background-position: bottom;
+    background-clip: padding-box;
+    display: inline-block;
+}
+
+.technologies label:has(> input[type=radio]:checked) {
+    color: white;
+    background-image: url(assets/selected.svg);
+}
+
+.technologies label:has(> input[type=radio]) {
+    color: #858585;
+    background-image: url(assets/unselected.svg);
+}
+
+.technologies .images {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 3em;
+}
+
+.technologies img {
+    height: 3em;
+    width: 3em;
+}
+
+.why-us {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+@media screen and (width <= 500px) {
+    .why-us {
+        flex-wrap: wrap;
+    }
+}
+
+.why-us section {
+    text-align: left;
+}
+
+.why-us h1 {
+    color: #858585;
+}
+
+.why-us img {
+    height: 80%;
+    width: 80%;
+    max-width: 24em;
+    max-height: 24em;
+}
+
+.why-us li {
+    display: flex;
+    align-items: center;
+}
+
+.why-us li::marker {
+    content: none;
+    display: none;
+}
+
+.why-us li img {
+    width: 1.5lh;
+    height: 1.5lh;
+    margin-right: 0.5em;
+}
+
+.why-us button {
+    background: linear-gradient(187.72deg, #4649B8 -20.1%, rgba(96, 69, 173, 0) 165.12%);
+    border: none;
+    border-radius: 0.25em;
+    font-size: larger;
+    text-transform: uppercase;
+    padding: 0.5em 1.5em;
+}
+
+.faq div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 4em;
+}
+
+.faq div p {
+    padding: 2em 0;
+    max-height: 3em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: flex;
+    align-items: center;
+}
+
+.faq div img {
+    height: 2em;
+    width: 2em;
+    margin-left: 2em;
+}
+
+.faq p:not(:nth-last-child(1)):not(:nth-last-child(2)) {
+    border-bottom: 2px solid #3FE3F319;
+}
+
+.discuss {
+    border: 2px solid #6A81FB19;
+    padding: 2em;
+}
+
+.discuss form {
+    display: grid;
+    grid-template:
+        "a d" 1fr
+        "b d" 1fr
+        "c d" 1fr;
+    gap: 2em;
+    padding: 2em 6em;
+}
+
+@media screen and (width <= 500px) {
+    .discuss form {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+    }
+}
+
+.discuss input {
+    background: none;
+    border: none;
+    border-bottom: 2px solid #4E5474;
+}
+
+.discuss textarea {
+    background: none;
+    border: 2px solid #4E5474;
+    margin-top: 0.5em;
+}
+
+.discuss form label {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    text-align: left;
+}
+
+.discuss form :nth-child(1) {grid-area: a;}
+.discuss form :nth-child(2) {grid-area: b;}
+.discuss form :nth-child(3) {grid-area: c;}
+.discuss form :nth-child(4) {grid-area: d;}
+
+.discuss label span span {
+    color: #F34F3F;
+}
+
+.discuss button {
+    background-color: #3FADF3;
+    border-radius: 0.25em;
+    border: none;
+    padding: 0.5em 1.5em;
+    font-size: larger;
+}
+
+footer {
+    margin-top: 8em;
+    margin-bottom: 4em;
+    display: flex;
+    justify-content: space-around;
+}
+
+footer img {
+    width: 1em;
+    height: 1em;
+}
+
+.cookies {
+    position: fixed;
+    right: 8px;
+    bottom: 8px;
+    background-color: #1F263D;
+    padding: 0.5em;
+    overflow: hidden;
+}
+
+.cookies h1 {
+    font-size: larger;
+    text-transform: none;
+    font-weight: 800;
+    margin: 0;
+}
+
+.cookies p {
+    margin: 0;
+}
+
+.cookies a {
+    color: #3FE3F3;
+}
+
+.cookies button {
+    margin-left: auto;
+    display: block;
+    border: none;
+    border-radius: 0.5em;
+    background-color: #3FADF3;
+    padding: 0.25em 1.5em;
+    text-transform: uppercase;
+}
