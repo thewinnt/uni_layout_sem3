@@ -117,7 +117,6 @@
                 <a href="/cases.html">View all <img src="assets/arrow_right.svg"></a>
             </span>
             <div>
-                <!-- TODO make carousel using guide from https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Overflow/Carousels -->
                 <section class="slider-element">
                     <h1>Service of transportation</h1>
                     <p>Element 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam at commodo scelerisque sit velit non. Consectetur cum odio facilisis nisi. Aliquet tortor tortor, nunc et, tincidunt et porttitor libero senectus. Eget massa tellus dictum morbi dui pellentesque varius.Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam at commodo scelerisque sit velit non. </p>
@@ -205,13 +204,13 @@
         <article class="subarticle technologies">
             <h1>Technologies being applied</h1>
             <span>
-                <label>Development<input type="radio" name="tabs-technologies" id="tab-development" checked></label>
-                <label>QA<input type="radio" name="tabs-technologies" id="tab-qa"></label>
-                <label>Management<input type="radio" name="tabs-technologies" id="tab-management"></label>
-                <label>Design<input type="radio" name="tabs-technologies" id="tab-design"></label>
-                <label>Business Analysis<input type="radio" name="tabs-technologies" id="tab-business-analysis"></label>
+                <label>Development<input type="radio" name="tabs-technologies" id="tab-development" checked class="data-tab-button"></label>
+                <label>QA<input type="radio" name="tabs-technologies" id="tab-qa" class="data-tab-button"></label>
+                <label>Management<input type="radio" name="tabs-technologies" id="tab-management" class="data-tab-button"></label>
+                <label>Design<input type="radio" name="tabs-technologies" id="tab-design" class="data-tab-button"></label>
+                <label>Business Analysis<input type="radio" name="tabs-technologies" id="tab-business-analysis" class="data-tab-button"></label>
             </span>
-            <span class="images">
+            <span class="images data-tab-content">
                 <img src="assets/technologies/laravel.svg" alt="it was called 'laravel', idk what this is">
                 <img src="assets/technologies/go.svg" alt="who am i even writing these for...">
                 <img src="assets/technologies/js.svg" alt="who am i even writing these for...">
@@ -219,6 +218,32 @@
                 <img src="assets/technologies/aws.svg" alt="who am i even writing these for...">
                 <img src="assets/technologies/ts.svg" alt="who am i even writing these for...">
                 <img src="assets/technologies/react.svg" alt="who am i even writing these for...">
+            </span>
+            <span class="images data-tab-content">
+                <img src="assets/technologies/react.svg" alt="who am i even writing these for...">
+                <img src="assets/technologies/js.svg" alt="who am i even writing these for...">
+                <img src="assets/technologies/laravel.svg" alt="it was called 'laravel', idk what this is">
+                <img src="assets/technologies/aws.svg" alt="who am i even writing these for...">
+            </span>
+            <span class="images data-tab-content">
+                <img src="assets/technologies/aws.svg" alt="who am i even writing these for...">
+                <img src="assets/technologies/js.svg" alt="who am i even writing these for...">
+                <img src="assets/technologies/laravel.svg" alt="it was called 'laravel', idk what this is">
+                <img src="assets/technologies/ts.svg" alt="who am i even writing these for...">
+                <img src="assets/technologies/react.svg" alt="who am i even writing these for...">
+            </span>
+            <span class="images data-tab-content">
+                <img src="assets/technologies/js.svg" alt="who am i even writing these for...">
+                <img src="assets/technologies/react.svg" alt="who am i even writing these for...">
+                <img src="assets/technologies/ts.svg" alt="who am i even writing these for...">
+            </span>
+            <span class="images data-tab-content">
+                <img src="assets/technologies/go.svg" alt="who am i even writing these for...">
+                <img src="assets/technologies/vue.svg" alt="who am i even writing these for...">
+                <img src="assets/technologies/react.svg" alt="who am i even writing these for...">
+                <img src="assets/technologies/laravel.svg" alt="it was called 'laravel', idk what this is">
+                <img src="assets/technologies/aws.svg" alt="who am i even writing these for...">
+                <img src="assets/technologies/ts.svg" alt="who am i even writing these for...">
             </span>
         </article>
         <article class="subarticle why-us">
@@ -277,5 +302,6 @@
     <script src="js/burger.js"></script>
     <script src="js/slider.js"></script>
     <script src="js/cookies.js"></script>
+    <script src="js/tabs.js"></script>
 </body>
 </html>
