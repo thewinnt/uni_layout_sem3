@@ -2,6 +2,10 @@ body {
     background-color: #1D1330;
 }
 
+body.no-scroll {
+    overflow: hidden;
+}
+
 body * {
     color: white;
     font-family: Jost, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -13,8 +17,76 @@ nav {
     align-items: center;
     flex-wrap: wrap;
 }
-nav > * {
-    margin: 0.5em 2.5em;
+
+@media (width>=512px) {
+    nav > *, .navigation-mobile > * {
+        margin: 0.5em 2.5em;
+    }
+    
+    .navigation-mobile, .burger-close {
+        display: none;
+    }
+}
+
+@media (width<=512px) {
+    nav > * {
+        margin: 0.5em;
+    }
+    
+    .navigation-mobile > * {
+        margin: 0.5em 2em;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        left: 0;
+        top: 0;
+        background-color: #1D1330;
+        width: 100%;
+        height: 100%;
+        justify-content: start;
+    }
+
+    .navigation-mobile {
+        display: flex;
+        position: sticky;
+        top: 0;
+        left: 0;
+        align-items: center;
+        justify-content: center;
+        background-color: #1D1330;
+    }
+
+    .navigation-mobile a:first-of-type img {
+        height: 2em;
+    }
+
+    button.burger-open, button.burger-close {
+        border: none;
+        background: none;
+    }
+
+    button.burger-open img {
+        height: 2em;
+        width: 2em;
+    }
+    
+    button.burger-close img {
+        height: 1em;
+        width: 1em;
+    }
+
+    button.burger-open span, button.burger-close span {
+        clip: rect(0 0 0 0);
+        clip-path: inset(50%);
+        height: 1px;
+        overflow: hidden;
+        position: absolute;
+        white-space: nowrap;
+        width: 1px;
+    }
 }
 
 nav * {
@@ -24,6 +96,10 @@ nav * {
 
 nav a:first-of-type img {
     height: 4em;
+}
+
+.no-underline {
+    text-decoration: none;
 }
 
 nav > :not(.no-underline):hover, nav details a:hover {
@@ -502,4 +578,8 @@ footer img {
     background-color: #3FADF3;
     padding: 0.25em 1.5em;
     text-transform: uppercase;
+}
+
+[hidden] {
+    display: none !important;
 }

@@ -8,10 +8,20 @@
     <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
     </style>
-
 </head>
 <body>
-    <nav>
+    <span class="navigation-mobile" id="navigation-mobile">
+        <button class="burger-open" id="burger-open">
+            <img src="assets/menu.svg" alt="Open menu">
+            <span>Open menu</span>
+        </button>
+        <a href="/" class="no-underline"><img src="assets/logo.svg" alt="Company logo"></a>
+    </span>
+    <nav id="navigation-menu">
+        <button class="burger-close" id="burger-close">
+            <img src="assets/close.svg" alt="Close menu">
+            <span>Close menu</span>
+        </button>
         <a href="/" class="no-underline"><img src="assets/logo.svg" alt="Company logo"></a>
         <a href="#about">About Us</a>
         <a href="#team">Team</a>
@@ -240,5 +250,6 @@
         <a href="/cookie-policy.html">Cookie Policy</a>
         <button>Accept</button>
     </div>
+    <script src="js/burger.js"></script>
 </body>
 </html>
