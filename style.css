@@ -187,6 +187,12 @@ h1, .intro button {
     padding-left: 10%;
 }
 
+@media (width <= 512px) {
+    .intro aside {
+        width: 100%;
+    }
+}
+
 .intro aside img {
     width: 100%;
 }
@@ -284,7 +290,8 @@ h1, .intro button {
 
 .cases > div {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
+    overflow: hidden;
 }
 
 .cases section {
@@ -292,6 +299,12 @@ h1, .intro button {
     text-align: justify;
     padding: 2em 3em;
     margin: 1em;
+}
+
+@media (width<=512px) {
+    .cases section {
+        padding: 1.5em 2em;
+    }
 }
 
 /* .cases .case1 {
@@ -355,6 +368,16 @@ h1, .intro button {
 .cases > img {
     margin-top: 2em;
     height: 0.75em;
+}
+
+.slider-control {
+    background: none;
+    border: none;
+}
+
+.slider-control img {
+    width: 1em;
+    height: 1em;
 }
 
 .technologies input[type=radio] {

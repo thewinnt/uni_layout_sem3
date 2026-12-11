@@ -41,8 +41,8 @@ function setMenuVisible(shown) {
     body.classList.remove("no-scroll");
 }
 
-setMenuVisible(this.innerWidth > 512);
-window.addEventListener("resize", () => setMenuVisible(this.innerWidth > 512));
+setMenuVisible(document.documentElement.clientWidth > 512);
+window.addEventListener("resize", () => setMenuVisible(document.documentElement.clientWidth > 512));
 
 if (openBtn instanceof HTMLButtonElement) {
     openBtn.addEventListener("click", () => setMenuShown(true));
