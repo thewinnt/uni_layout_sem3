@@ -16,7 +16,6 @@ const navMenu = document.getElementById("navigation-menu");
 const navBarMobile = document.getElementById("navigation-mobile");
 const body = document.body;
 var currentState = false;
-// TODO toggle menu state
 
 function setMenuShown(shown) {
     if (shown) {

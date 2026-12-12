@@ -37,8 +37,9 @@ function setOpenSlide(index) {
     }
     if (!mobile) {
         if (index == slides.length - 1) {
-            slides[0].parentElement.appendChild(copyOfFirst);
             hide(slides[0]);
+            slides[0].parentElement.appendChild(copyOfFirst);
+            show(copyOfFirst);
             extraAppended = true;
         } else if (extraAppended) {
             slides[0].parentElement.removeChild(copyOfFirst);

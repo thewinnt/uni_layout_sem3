@@ -18,7 +18,7 @@
         <a href="/" class="no-underline"><img src="assets/logo.svg" alt="Company logo"></a>
     </span>
     <nav id="navigation-menu">
-        <button class="burger-close" id="burger-close">
+        <button class="close burger-close" id="burger-close">
             <img src="assets/close.svg" alt="Close menu">
             <span>Close menu</span>
         </button>
@@ -47,14 +47,29 @@
                 <img src="assets/arrow_down.svg">
             </summary>
         </details>
-        <button class="no-underline"><a href="/">Get Consultation</a></button>
+        <button class="no-underline btn-open-dialog">Get Consultation</button>
     </nav>
+    <dialog class="subarticle discuss" id="discuss-window">
+        <button class="close btn-close-dialog" id="close-dialog">
+            <img src="assets/close.svg" alt="Close dialog">
+            <span>Close dialog</span>
+        </button>
+        <h1>Discuss a project</h1>
+        <p>This information we will send and respond to you</p>
+        <form action="/submit" method="post" id="submit-modal">
+            <label><span>Name <span>*</span></span><input type="text" name="name" id="submit-name" required></label>
+            <label><span>Phone <span>*</span></span><input type="tel" name="phone" id="submit-phone" required></label>
+            <label><span>Email <span>*</span></span><input type="email" name="email" id="submit-email" required></label>
+            <label>Tell us more about your idea<textarea name="tell-more" id="submit-more"></textarea></label>
+        </form>
+        <button type="submit" form="submit-modal" id="dialog-submit">Submit</button>
+    </dialog>
     <main>
-        <article class="intro">
+        <article class="intro" id="about">
             <section>
                 <h1>Customize the design on the website</h1>
                 <p>You give us a task - we make it a reality. Professsional thing making for various customers since 1997.</p>
-                <button>Project consulting</button>
+                <button class="btn-open-dialog">Project consulting</button>
             </section>
             <aside>
                 <img src="assets/languages.svg" alt="Logos of PHP, WordPress, AWS, JS, Unity and some other things">
@@ -111,7 +126,7 @@
                 </section>
             </div>
         </article>
-        <article class="subarticle cases">
+        <article class="subarticle cases" id="team">
             <span>
                 <h1>Successful cases</h1>
                 <a href="/cases.html">View all <img src="assets/arrow_right.svg"></a>
@@ -256,19 +271,49 @@
                     <li><img src="assets/listmarker.svg" alt=""> Development of your product as an end-to-end solution, outsource / outstaff / in-house cooperation</li>
                     <li><img src="assets/listmarker.svg" alt=""> Development of your product as an end-to-end solution, outsource / outstaff / in-house cooperation</li>
                 </ul>
-                <button>Discuss your project</button>
+                <button class="btn-open-dialog">Discuss your project</button>
             </section>
             <img src="assets/why-us.svg" alt="98% High Performance">
         </article>
         <article class="subarticle faq">
             <h1>Frequently asked questions</h1>
             <div>
-                <p class="expandable">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam at commodo scelerisque sit velit non. Consectetur cum odio facilisis nisi. Aliquet tortor tortor, nunc et, tincidunt et porttitor libero senectus. <img src="assets/arrow_down.svg" alt=""></p>
-                <p class="expandable">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam at commodo scelerisque sit velit non. Consectetur cum odio facilisis nisi. Aliquet tortor tortor, nunc et, tincidunt et porttitor libero senectus. <img src="assets/arrow_down.svg" alt=""></p>
-                <p class="expandable">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam at commodo scelerisque sit velit non. Consectetur cum odio facilisis nisi. Aliquet tortor tortor, nunc et, tincidunt et porttitor libero senectus. <img src="assets/arrow_down.svg" alt=""></p>
-                <p class="expandable">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam at commodo scelerisque sit velit non. Consectetur cum odio facilisis nisi. Aliquet tortor tortor, nunc et, tincidunt et porttitor libero senectus. <img src="assets/arrow_down.svg" alt=""></p>
-                <p class="expandable">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam at commodo scelerisque sit velit non. Consectetur cum odio facilisis nisi. Aliquet tortor tortor, nunc et, tincidunt et porttitor libero senectus. <img src="assets/arrow_down.svg" alt=""></p>
-                <p class="expandable">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam at commodo scelerisque sit velit non. Consectetur cum odio facilisis nisi. Aliquet tortor tortor, nunc et, tincidunt et porttitor libero senectus. <img src="assets/arrow_down.svg" alt=""></p>
+                <span>
+                    <details>
+                        <summary>Question 1</summary>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam at commodo scelerisque sit velit non. Consectetur cum odio facilisis nisi. Aliquet tortor tortor, nunc et, tincidunt et porttitor libero senectus.</p>
+                    </details>
+                </span>
+                <span>
+                    <details>
+                        <summary>Question 2</summary>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam at commodo scelerisque sit velit non. Consectetur cum odio facilisis nisi. Aliquet tortor tortor, nunc et, tincidunt et porttitor libero senectus.</p>
+                    </details>
+                </span>
+                <span>
+                    <details>
+                        <summary>Question 3</summary>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam at commodo scelerisque sit velit non. Consectetur cum odio facilisis nisi. Aliquet tortor tortor, nunc et, tincidunt et porttitor libero senectus.</p>
+                    </details>
+                </span>
+                <span>
+                    <details>
+                        <summary>Question 4</summary>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam at commodo scelerisque sit velit non. Consectetur cum odio facilisis nisi. Aliquet tortor tortor, nunc et, tincidunt et porttitor libero senectus.</p>
+                    </details>
+                </span>
+                <span>
+                    <details>
+                        <summary>Question 5</summary>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam at commodo scelerisque sit velit non. Consectetur cum odio facilisis nisi. Aliquet tortor tortor, nunc et, tincidunt et porttitor libero senectus.</p>
+                    </details>
+                </span>
+                <span>
+                    <details>
+                        <summary>Question 6</summary>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam at commodo scelerisque sit velit non. Consectetur cum odio facilisis nisi. Aliquet tortor tortor, nunc et, tincidunt et porttitor libero senectus.</p>
+                    </details>
+                </span>
             </div>
         </article>
         <article class="subarticle discuss">
@@ -303,5 +348,6 @@
     <script src="js/slider.js"></script>
     <script src="js/cookies.js"></script>
     <script src="js/tabs.js"></script>
+    <script src="js/modalWindow.js"></script>
 </body>
 </html>
