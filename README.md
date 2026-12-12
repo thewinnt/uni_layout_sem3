@@ -12,4 +12,4 @@
 - аккордеон(ы?)
 - штука с cookies (я не знаю, как оно правильно называется)
 
-Ну и ещё это можно будет [посмотреть](https://github.com/thewinnt/uni_layout_sem3) на GitHub Pages, когда всё будет готово, это тоже указано в задании.
+Ну и ещё это можно [посмотреть](https://thewinnt.github.io/uni_layout_sem3/page.html) на GitHub Pages, это тоже указано в задании.
